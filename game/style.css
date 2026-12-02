@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 20%, #1d2b53 0%, #0b1026 55%, #05070f 100%);
+  color: #e8f4ff;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+.cabinet {
+  width: min(1020px, 96vw);
+  padding: 18px 18px 12px;
+  border: 3px solid #3fd2ff;
+  border-radius: 18px;
+  background: rgba(8, 14, 34, 0.92);
+  box-shadow: 0 0 34px rgba(63, 210, 255, 0.35), inset 0 0 24px rgba(63, 210, 255, 0.08);
+}
+
+.marquee { text-align: center; margin-bottom: 10px; }
+
+.marquee h1 {
+  margin: 0;
+  font-size: clamp(26px, 4vw, 42px);
+  letter-spacing: 4px;
+  color: #ffe66d;
+  text-shadow: 0 0 12px rgba(255, 230, 109, 0.65), 3px 3px 0 #b83a5e;
+}
+
+.marquee p { margin: 4px 0 0; color: #9fd8ff; font-size: 15px; }
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid #274b73;
+  border-radius: 10px;
+  background: #071022;
+  cursor: crosshair;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  justify-content: center;
+  padding-top: 10px;
+  color: #cfe9ff;
+  font-size: 13px;
+}
+
+kbd {
+  padding: 1px 6px;
+  border: 1px solid #5b7fa6;
+  border-bottom-width: 3px;
+  border-radius: 5px;
+  background: #12233f;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+}
